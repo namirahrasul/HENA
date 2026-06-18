@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HealthBench Local · AI Evaluation</title>
+    <meta name="description" content="Evaluating OpenAI HealthBench against locally spoken health questions. Benchmarking chatbots and mainstream LLMs." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header" role="banner">
+        <div class="container header-inner">
+            <div class="logo">
+                <span class="logo-icon">⨁</span>
+                <span class="logo-text">HealthBench<span class="logo-local">·Local</span></span>
+            </div>
+            <nav class="nav-primary" aria-label="Main navigation">
+                <ul>
+                    <li><a href="#overview">Overview</a></li>
+                    <li><a href="#methodology">Methodology</a></li>
+                    <li><a href="#results">Results</a></li>
+                    <li><a href="#team">Team</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="overview">
+        <div class="container hero-inner">
+            <div class="hero-content">
+                <span class="hero-badge">Research Project 2026</span>
+                <h1 class="hero-title">
+                    Evaluating Health AI<br />
+                    <span class="hero-title-highlight">in Local Contexts</span>
+                </h1>
+                <p class="hero-description">
+                    We benchmark OpenAI's HealthBench dataset against locally spoken
+                    health questions across multiple languages, measuring the real-world
+                    performance of leading chatbots and LLMs.
+                </p>
+                <div class="hero-actions">
+                    <a href="#results" class="btn btn-primary">View Results</a>
+                    <a href="#methodology" class="btn btn-secondary">Our Approach</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-graphic">
+                    <div class="graphic-ring"></div>
+                    <div class="graphic-ring"></div>
+                    <div class="graphic-ring"></div>
+                    <div class="graphic-center">
+                        <span>AI</span>
+                        <span>⚕</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <span class="scroll-line"></span>
+        </div>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats" aria-label="Key statistics">
+        <div class="container stats-grid">
+            <div class="stat-card" data-count="1247">
+                <span class="stat-number" data-target="1247">0</span>
+                <span class="stat-label">Health questions evaluated</span>
+            </div>
+            <div class="stat-card" data-count="8">
+                <span class="stat-number" data-target="8">0</span>
+                <span class="stat-label">LLMs benchmarked</span>
+            </div>
+            <div class="stat-card" data-count="6">
+                <span class="stat-number" data-target="6">0</span>
+                <span class="stat-label">Languages covered</span>
+            </div>
+            <div class="stat-card" data-count="94">
+                <span class="stat-number" data-target="94">0</span>
+                <span class="stat-label">Performance gap (Δ)</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== METHODOLOGY ===== -->
+    <section class="methodology" id="methodology">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">How we evaluate</span>
+                <h2 class="section-title">Methodology</h2>
+                <p class="section-subtitle">
+                    A rigorous framework combining automated benchmarking with
+                    human-in-the-loop validation for local health contexts.
+                </p>
+            </div>
+            <div class="methodology-grid">
+                <div class="method-card">
+                    <div class="method-icon">📊</div>
+                    <h3>Dataset Curation</h3>
+                    <p>
+                        We curated a diverse set of health questions from local communities,
+                        covering symptoms, treatments, nutrition, and mental health across
+                        6 languages.
+                    </p>
+                </div>
+                <div class="method-card">
+                    <div class="method-icon">⚙️</div>
+                    <h3>Benchmark Framework</h3>
+                    <p>
+                        Each model was evaluated on both the OpenAI HealthBench dataset and
+                        our local health questions using consistent metrics and temperature
+                        settings.
+                    </p>
+                </div>
+                <div class="method-card">
+                    <div class="method-icon">🧠</div>
+                    <h3>Human Validation</h3>
+                    <p>
+                        A panel of domain experts reviewed model outputs for clinical
+                        accuracy, cultural appropriateness, and language naturalness.
+                    </p>
+                </div>
+                <div class="method-card">
+                    <div class="method-icon">📈</div>
+                    <h3>Performance Metrics</h3>
+                    <p>
+                        We measured accuracy, coherence, and safety across both datasets,
+                        with statistical significance testing for cross-lingual performance.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== RESULTS ===== -->
+    <section class="results" id="results">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Performance data</span>
+                <h2 class="section-title">Key Results</h2>
+                <p class="section-subtitle">
+                    Comparing model performance on HealthBench vs. locally spoken health questions.
+                    The gap reveals challenges in real-world health AI deployment.
+                </p>
+            </div>
+            <div class="results-chart-wrapper">
+                <div class="chart-container">
+                    <canvas id="benchmarkChart" aria-label="Bar chart comparing LLM performance on HealthBench and Local Health Questions"></canvas>
+                </div>
+                <div class="chart-legend">
+                    <div class="legend-item">
+                        <span class="legend-color" style="background: #2d8f4e;"></span>
+                        <span>HealthBench (OpenAI)</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color" style="background: #3d7b8c;"></span>
+                        <span>Local Health Questions</span>
+                    </div>
+                </div>
+            </div>
+            <div class="results-insight">
+                <p class="insight-text">
+                    <strong>Key finding:</strong> While leading models excel on standard benchmarks,
+                    performance drops significantly (14–22%) when faced with locally spoken health
+                    questions, highlighting the need for more diverse training data and
+                    culturally-aware evaluation.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TEAM ===== -->
+    <section class="team" id="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Research team</span>
+                <h2 class="section-title">The People Behind the Study</h2>
+                <p class="section-subtitle">
+                    An interdisciplinary group of researchers, clinicians, and AI engineers
+                    dedicated to equitable health AI.
+                </p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-avatar" style="background: #2d8f4e20; color: #2d8f4e;">DR</div>
+                    <h4>Dr. Aisha Reddy</h4>
+                    <span class="team-role">Principal Investigator</span>
+                    <p>AI Ethics &amp; Public Health, Stanford</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar" style="background: #3d7b8c20; color: #3d7b8c;">MK</div>
+                    <h4>Michael Kariuki</h4>
+                    <span class="team-role">NLP Engineer</span>
+                    <p>Multilingual AI, Mozilla Foundation</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar" style="background: #c4a86a20; color: #c4a86a;">LW</div>
+                    <h4>Dr. Lin Wei</h4>
+                    <span class="team-role">Clinical Advisor</span>
+                    <p>Internal Medicine, Johns Hopkins</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar" style="background: #2d8f4e20; color: #2d8f4e;">SN</div>
+                    <h4>Sophia Ndlovu</h4>
+                    <span class="team-role">Research Analyst</span>
+                    <p>Health Policy &amp; Data Science, Oxford</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="logo-icon">⨁</span>
+                <span class="logo-text">HealthBench<span class="logo-local">·Local</span></span>
+                <p class="footer-description">
+                    Advancing equitable health AI through rigorous, culturally-aware benchmarking.
+                </p>
+            </div>
+            <div class="footer-links">
+                <div>
+                    <h4>Project</h4>
+                    <ul>
+                        <li><a href="#overview">Overview</a></li>
+                        <li><a href="#methodology">Methodology</a></li>
+                        <li><a href="#results">Results</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">GitHub Repo</a></li>
+                        <li><a href="#">Paper (PDF)</a></li>
+                        <li><a href="#">Data</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">Email</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 HealthBench·Local. All rights reserved.</p>
+                <p>Built with ❤️ for open research.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
